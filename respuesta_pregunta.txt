@@ -1,0 +1,6 @@
+¿Analiza cada aplicación y que diferencia vez a la hora de
+ correr el código?
+ContadorSinSynchonize: Debido a la falta de sincronización, se producen 
+condiciones de carrera (race conditions): 
+los hilos pueden sobrescribir el valor de cont
+ContadorConSynchonize: Esto asegura que solo un hilo a la vez puede modificar cont.
